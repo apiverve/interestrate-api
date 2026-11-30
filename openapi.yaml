@@ -2,7 +2,7 @@ openapi: 3.0.4
 info:
   title: Interest Rate
   description: >-
-    Interest Rate retrieves central bank policy rates for 22 major economies by
+    Interest Rate retrieves central bank policy rates for 23 major economies by
     country code. It delivers the latest interest rate percentage, central bank
     name, recorded date, and whether the rate moved up, down, or remained
     unchanged, while paid plans add the 12-month change, the 12-month high, low
@@ -34,7 +34,10 @@ paths:
           schema:
             type: string
           required: true
-          description: 2-letter country code
+          description: >-
+            Country code: AU, BR, CA, CH, CN, CZ, DK, EU (euro area), GB, HU,
+            IL, IN, JP, KR, MX, NO, NZ, PL, RU, SE, TR, US or ZA. ISO 3-letter
+            codes (USA, GBR) and UK are also accepted
           example: US
         - name: date
           in: query

@@ -1,6 +1,6 @@
 # [Interest Rate API](https://apiverve.com/marketplace/interestrate?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Interest Rate retrieves central bank policy rates for 22 major economies by country code. It delivers the latest interest rate percentage, central bank name, recorded date, and whether the rate moved up, down, or remained unchanged, while paid plans add the 12-month change, the 12-month high, low and average, and the last 12 monthly rates.
+Interest Rate retrieves central bank policy rates for 23 major economies by country code. It delivers the latest interest rate percentage, central bank name, recorded date, and whether the rate moved up, down, or remained unchanged, while paid plans add the 12-month change, the 12-month high, low and average, and the last 12 monthly rates.
 
 The Interest Rate API provides a simple, reliable way to integrate interest rate functionality into your applications. Built for developers who need production-ready interest rate capabilities without the complexity of building from scratch.
 
