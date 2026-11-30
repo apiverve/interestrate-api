@@ -24,7 +24,7 @@ class ValidationError(InterestrateAPIClientError):
 class InterestrateAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
-        "country": {"type": "string", "required": True, "minLength": 2, "maxLength": 2},
+        "country": {"type": "string", "required": True, "minLength": 2, "maxLength": 3},
         "date": {"type": "string", "required": False},
         "history": {"type": "boolean", "required": False, "default": False},
         "changes": {"type": "boolean", "required": False, "default": False}
