@@ -1,6 +1,6 @@
 # Interest Rate API - Dart/Flutter Client
 
-Interest Rate retrieves central bank policy rates for 22 major economies by country code. It delivers the latest interest rate percentage, central bank name, recorded date, and whether the rate moved up, down, or remained unchanged, while paid plans add the 12-month change, the 12-month high, low and average, and the last 12 monthly rates.
+Interest Rate retrieves central bank policy rates for 23 major economies by country code. It delivers the latest interest rate percentage, central bank name, recorded date, and whether the rate moved up, down, or remained unchanged, while paid plans add the 12-month change, the 12-month high, low and average, and the last 12 monthly rates.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_interestrate.svg)](https://pub.dev/packages/apiverve_interestrate)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_interestrate: ^1.2.6
+  apiverve_interestrate: ^1.2.7
 ```
 
 Then run:

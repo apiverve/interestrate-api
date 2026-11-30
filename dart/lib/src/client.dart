@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/interestrate?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [country] (required) - 2-letter country code [minLength: 2, maxLength: 2]
+/// * [country] (required) - Country code: AU, BR, CA, CH, CN, CZ, DK, EU (euro area), GB, HU, IL, IN, JP, KR, MX, NO, NZ, PL, RU, SE, TR, US or ZA. ISO 3-letter codes (USA, GBR) and UK are also accepted [minLength: 2, maxLength: 3]
 /// * [date] - Optional month in YYYY-MM format for a historical lookup. Omit for the current rate.
 /// * [history] - Include the 12 monthly rates ending at the returned month
 /// * [changes] - Include the 12-month change and the 12-month high, low and average
@@ -60,7 +60,7 @@ class InterestrateClient {
 
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
-    'country': ValidationRule(type: 'string', required: true, minLength: 2, maxLength: 2),
+    'country': ValidationRule(type: 'string', required: true, minLength: 2, maxLength: 3),
     'date': ValidationRule(type: 'string', required: false),
     'history': ValidationRule(type: 'boolean', required: false),
     'changes': ValidationRule(type: 'boolean', required: false),
