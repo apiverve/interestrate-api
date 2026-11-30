@@ -11,7 +11,7 @@ namespace APIVerve.API.InterestRate
     public class InterestRateQueryOptions
     {
         /// <summary>
-        /// 2-letter country code
+        /// Country code: AU, BR, CA, CH, CN, CZ, DK, EU (euro area), GB, HU, IL, IN, JP, KR, MX, NO, NZ, PL, RU, SE, TR, US or ZA. ISO 3-letter codes (USA, GBR) and UK are also accepted
         /// </summary>
         [JsonProperty("country")]
         public string Country { get; set; }
