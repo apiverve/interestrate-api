@@ -1,6 +1,6 @@
 # Interest Rate API
 
-Interest Rate retrieves central bank policy rates for 22 major economies by country code. It delivers the latest interest rate percentage, central bank name, recorded date, and whether the rate moved up, down, or remained unchanged, while paid plans add the 12-month change, the 12-month high, low and average, and the last 12 monthly rates.
+Interest Rate retrieves central bank policy rates for 23 major economies by country code. It delivers the latest interest rate percentage, central bank name, recorded date, and whether the rate moved up, down, or remained unchanged, while paid plans add the 12-month change, the 12-month high, low and average, and the last 12 monthly rates.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/interestrate.svg)](https://www.npmjs.com/package/@apiverve/interestrate)
 
