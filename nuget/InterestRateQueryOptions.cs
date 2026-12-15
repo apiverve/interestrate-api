@@ -17,7 +17,7 @@ namespace APIVerve.API.InterestRate
         public string Country { get; set; }
 
         /// <summary>
-        /// Optional month in YYYY-MM format for a historical lookup. Omit for the current rate.
+        /// Optional month in YYYY-MM format for a historical lookup; a full date (YYYY-MM-DD) looks up its month and is echoed as requestedDate. Omit for the current rate.
         /// </summary>
         [JsonProperty("date")]
         public string Date { get; set; }
